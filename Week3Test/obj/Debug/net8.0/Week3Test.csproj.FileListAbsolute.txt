@@ -1,0 +1,14 @@
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\bin\Debug\net8.0\Week3Test.exe
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\bin\Debug\net8.0\Week3Test.deps.json
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\bin\Debug\net8.0\Week3Test.runtimeconfig.json
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\bin\Debug\net8.0\Week3Test.dll
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\bin\Debug\net8.0\Week3Test.pdb
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.AssemblyInfoInputs.cache
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.AssemblyInfo.cs
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.csproj.CoreCompileInputs.cache
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.dll
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\refint\Week3Test.dll
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.pdb
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\Week3Test.genruntimeconfig.cache
+C:\Users\Gerly Z\source\repos\Week3Switch\Week3Test\obj\Debug\net8.0\ref\Week3Test.dll
